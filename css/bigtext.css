@@ -1,0 +1,38 @@
+body.large{
+    font-size: 1.5rem !important;
+}
+
+body.large .btn{
+    font-size: 1.5rem !important;
+}
+
+body.large .category{
+    font-size: 0.8rem !important;
+}
+
+body.large p{
+    font-size: larger;
+}
+
+body.large .container{
+    width: 100% !important;
+}
+
+body.large :is(input[type="text"]){
+    height: 150px !important;
+    font-size: 1.5rem !important;
+}
+
+body.large :is(input[type="email"]){
+    height: 150px !important;
+    font-size: 1.5rem !important;
+}
+
+body.large :is(input[type="tel"]){
+    height: 150px !important;
+    font-size: 1.5rem !important;
+}
+
+body.large textarea{
+    font-size: 1.5rem !important;
+}

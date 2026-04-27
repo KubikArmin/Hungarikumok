@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    >
+    <link rel="stylesheet" href="css/basic.css" >
+    <title>Hungarikumok - Nyereményjáték</title>
+  </head>
+  <body>
+    <div class="container w-80">
+      <header>
+        <nav class="atugor">
+          <h2 class="visually-hidden">Ugrás a tartalomra</h2>
+          <a class="visually-hidden-focusable" href="#tartalom">Ugrás a tartalomra</a>
+        </nav>
+        <nav id="styleswitch">
+          <label for="styleSwitcher">Stílus: </label>
+          <select id="styleSwitcher">
+            <option value="normal">Normál</option>
+            <option value="large">Nagy betűméret</option>
+          </select>
+        </nav>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+          <div class="container-fluid">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+              <img
+                src="media/logo.png"
+                alt="Hungarikum logó"
+                width="80"
+                height="80"
+                class="d-inline-block align-text-top"
+              >
+            </a>
+            <button
+              class="navbar-toggler"
+              type="button"
+              data-bs-toggle="collapse"
+              data-bs-target="#navbarNavAltMarkup"
+              aria-controls="navbarNavAltMarkup"
+              aria-expanded="false"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div
+              class="collapse navbar-collapse justify-content-center"
+              id="navbarNavAltMarkup"
+            >
+              <div class="navbar-nav">
+                <a class="nav-link" aria-current="page" href="index.html"
+                  >Kezdőlap</a
+                >
+                <a class="nav-link" href="collection.html">Gyűjtemény</a>
+                <a class="nav-link" href="discover.html">Felfedezés</a>
+                <a class="nav-link active" href="competition.html">Nyereményjáték</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <a href="media/nyeremeny.jpg">
+          <div class="row">
+            <img src="media/nyeremeny_thumbnail.jpg" alt="PICK téli szalámi illusztrácio" >
+          </div>
+        </a>
+      </header>
+      <main>
+        <p id="tartalom" class="tajekoztato mt-3">
+          A PICK Téliszalámi felajánlásából egy ajándékcsomagot sorsolunk ki
+          azok között, akik az alábbi kvízt helyesen töltik ki <br />
+          2025. május 16-áig. Sok szerencsét, lássuk a kvízt!
+        </p>
+        <form
+          action="mailto:kubikarminmartin@gmail.com"
+          method="post"
+          enctype="text/plain"
+        >
+          <h1>Kvíz</h1>
+          <div class="row">
+            <div class="col-12 col-lg-6">
+              <div class="form-check">
+                <ol>
+                  <li>
+                    <p class="form-label">Mennyi érték tartozik a Hungarikumok Gyűjteményébe?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k1" value="25" id="k1a" required />
+                      <label class="form-check-label" for="k1a">25</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k1" value="45" id="k1b" />
+                      <label class="form-check-label" for="k1b">45</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k1" value="83" id="k1c" />
+                      <label class="form-check-label" for="k1c">83</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Ki dönt arról, hogy mi lehet hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k2" value="Hungarikum Bizottsag" id="k2a" required />
+                      <label class="form-check-label" for="k2a">Hungarikum Bizottság</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k2" value="Miniszterelnok" id="k2b" />
+                      <label class="form-check-label" for="k2b">Miniszterelnök</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k2" value="Barki" id="k2c" />
+                      <label class="form-check-label" for="k2c">Bárki</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Az alábbiak közül melyik hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k3" value="Makos guba" id="k3a" required />
+                      <label class="form-check-label" for="k3a">Mákos guba</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k3" value="Paprikas csirke" id="k3b" />
+                      <label class="form-check-label" for="k3b">Paprikás csirke</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k3" value="Bajai halaszle" id="k3c" />
+                      <label class="form-check-label" for="k3c">Bajai halászlé</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Az alábbiak közül melyik nem hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k4" value="Rubik-kocka" id="k4a" required />
+                      <label class="form-check-label" for="k4a">Rubik-kocka</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k4" value="UNICUM keserulikor" id="k4b" />
+                      <label class="form-check-label" for="k4b">UNICUM keserűlikőr</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k4" value="Kurt adatmentes" id="k4c" />
+                      <label class="form-check-label" for="k4c">Kürt adatmentés</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Milyen színeket tartalmaz a hungarikum védjegy?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k5" value="kek, feher" id="k5a" required />
+                      <label class="form-check-label" for="k5a">kék, fehér</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k5" value="piros, fekete" id="k5b" />
+                      <label class="form-check-label" for="k5b">piros, fekete</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k5" value="piros, feher, zold" id="k5c" />
+                      <label class="form-check-label" for="k5c">piros, fehér, zöld</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Az alábbiak közül melyik nem hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k6" value="Szikviz" id="k6a" required />
+                      <label class="form-check-label" for="k6a">Szikvíz</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k6" value="Szentesi paprika" id="k6b" />
+                      <label class="form-check-label" for="k6b">Szentesi paprika</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k6" value="Vecsesi kaposzta" id="k6c" />
+                      <label class="form-check-label" for="k6c">Vecsési káposzta</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Ki készített szikvizet először Magyarországon?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k7" value="Jedlik Anyos" id="k7a" required />
+                      <label class="form-check-label" for="k7a">Jedlik Ányos</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k7" value="Szechenyi Istvan" id="k7b" />
+                      <label class="form-check-label" for="k7b">Széchenyi István</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k7" value="Gundel Karoly" id="k7c" />
+                      <label class="form-check-label" for="k7c">Gundel Károly</label>
+                    </div>
+                  </li>
+                </ol>                
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="form-check">
+                <ol start="8">
+                  <li>
+                    <p class="form-label">Az alábbiak közül melyik hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k8" value="Alfoldi kamillaviragzat" id="k8a" required />
+                      <label class="form-check-label" for="k8a">Alföldi kamillavirágzat</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k8" value="Ajka Kristaly" id="k8b" />
+                      <label class="form-check-label" for="k8b">Ajka Kristály</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k8" value="Szegedi papucs" id="k8c" />
+                      <label class="form-check-label" for="k8c">Szegedi papucs</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Melyek a Béres Csepp legfontosabb hatásai?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k9" value="kohogescsillapito" id="k9a" required />
+                      <label class="form-check-label" for="k9a">köhögéscsillapító</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k9" value="immunerosito" id="k9b" />
+                      <label class="form-check-label" for="k9b">immunerősítő</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k9" value="fajdalomcsillapito" id="k9c" />
+                      <label class="form-check-label" for="k9c">fájdalomcsillapító</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Hol van a Zsolnay Porcelánmanufaktúra központja?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k10" value="Budapest" id="k10a" required />
+                      <label class="form-check-label" for="k10a">Budapest</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k10" value="Keszthely" id="k10b" />
+                      <label class="form-check-label" for="k10b">Keszthely</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k10" value="Pecs" id="k10c" />
+                      <label class="form-check-label" for="k10c">Pécs</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Melyik település híres a busójárásról?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k11" value="Debrecen" id="k11a" required />
+                      <label class="form-check-label" for="k11a">Debrecen</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k11" value="Szeged" id="k11b" />
+                      <label class="form-check-label" for="k11b">Szeged</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k11" value="Mohacs" id="k11c" />
+                      <label class="form-check-label" for="k11c">Mohács</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Mit jelent az a szó, hogy hungarikum?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k12" value="osi magyar torzs neve" id="k12a" required />
+                      <label class="form-check-label" for="k12a">ősi magyar törzs neve</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k12" value="Magyarorszagrol szarmazo" id="k12b" />
+                      <label class="form-check-label" for="k12b">Magyarországról származó</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k12" value="nemzeti ertekek elnevezese" id="k12c" />
+                      <label class="form-check-label" for="k12c">nemzeti értékek elnevezése</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">
+                      Az akácméz a méztermelés hány százalékát teszi ki Magyarországon?
+                    </p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k13" value="50%" id="k13a" required />
+                      <label class="form-check-label" for="k13a">50%</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k13" value="30%" id="k13b" />
+                      <label class="form-check-label" for="k13b">30%</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k13" value="100%" id="k13c" />
+                      <label class="form-check-label" for="k13c">100%</label>
+                    </div>
+                  </li>
+                
+                  <li>
+                    <p class="form-label">Melyik alábbi település híres a vöröshagymáról?</p>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k14" value="Ajka" id="k14a" required />
+                      <label class="form-check-label" for="k14a">Ajka</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k14" value="Mako" id="k14b" />
+                      <label class="form-check-label" for="k14b">Makó</label>
+                    </div>
+                    <div class="form-check">
+                      <input class="form-check-input" type="radio" name="k14" value="Kecskemet" id="k14c" />
+                      <label class="form-check-label" for="k14c">Kecskemét</label>
+                    </div>
+                  </li>
+                </ol>                
+              </div>
+            </div>
+          </div>
+          <h1>Beküldő adatai</h1>
+          <div class="row justify-content-center">
+            <div class="col-lg-6">
+              <div class="row">
+                <div class="col">
+                  <div class="form-floating mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="vezetek"
+                      placeholder="Vezetéknév"
+                      required
+                      maxlength="30"
+                    />
+                    <label for="vezetek">Vezetéknév</label>
+                  </div>
+                </div>
+                <div class="col">
+                  <div class="form-floating mb-3">
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="kereszt"
+                      placeholder="Keresztnév"
+                      required
+                      maxlength="30"
+                    />
+                    <label for="kereszt">Keresztnév</label>
+                  </div>
+                </div>
+              </div>
+              <div class="form-floating mb-3 w-75">
+                <input
+                  type="email"
+                  class="form-control"
+                  id="email"
+                  placeholder="E-mail cím"
+                  required
+                  maxlength="50"
+                />
+                <label for="email">E-mail cím</label>
+              </div>
+              <div class="form-floating w-75">
+                <input
+                  type="tel"
+                  class="form-control"
+                  id="tel"
+                  placeholder="Telefonszám"
+                  required
+                  maxlength="20"
+                />
+                <label for="tel">Telefonszám</label>
+              </div>
+              <div class="form-check my-3">
+                <input
+                  class="form-check-input"
+                  type="checkbox"
+                  value="1"
+                  id="ertesit"
+                />
+                <label class="form-check-label" for="ertesit">
+                  Szeretnék email-es emlékeztetőt kapni a közelgő
+                  hungarikumokkal kapcsolatos programokról
+                </label>
+              </div>
+              <div class="mb-3">
+                <label for="exampleFormControlTextarea1" class="form-label"
+                  >Melyik hungarikum a kedvence, és miért?</label
+                >
+                <textarea
+                  class="form-control"
+                  id="exampleFormControlTextarea1"
+                  rows="3"
+                  maxlength="200"
+                  placeholder="pl.: a csabai kolbász, mert a gyerekkorom ízeire emlékeztet"
+                ></textarea>
+              </div>
+              <div
+                class="d-flex justify-content-center align-items-center mb-2"
+              >
+                <div class="mx-2">
+                  <button
+                    class="btn btn-primary fw-bold"
+                    type="submit"
+                    value="Beküldés"
+                  >
+                    Beküldés
+                  </button>
+                </div>
+                <div>
+                  <button class="btn btn-danger fw-bold" type="reset">
+                    Adatok törlése
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+      </main>
+      <footer class="row p-2">
+        <div class="col-md-12 col-lg-6 left">
+          <p><b> További információkért látogasson el: </b></p>
+          <p>
+            <a href="https://www.hungarikum.hu/hu/" target="_blank"
+              >Hungarikumok Gyűjteménye</a
+            >
+          </p>
+          <p>
+            <a href="https://hungarikum.kormany.hu/index" target="_blank"
+              >Hungarikum Bizottság</a
+            >
+          </p>
+          <p>
+            <a href="https://www.mnhsz.com/" target="_blank"
+              >Magyar Nemzeti Értékek és Hungarikumok Szövetsége</a
+            >
+          </p>
+          <p>
+            <a
+              href="https://hu.wikipedia.org/wiki/Hungarikum_(jog)"
+              target="_blank"
+              >Hungarikum (jog)</a
+            >
+          </p>
+        </div>
+        <div class="col-md-12 col-lg-6 right">
+          <p>Készítette:</p>
+          <p><i>Kubik Ármin Martin</i></p>
+          <p>J744CC</p>
+        </div>
+        <script
+          src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+          crossorigin="anonymous"
+        ></script>
+        <script src="js/styleswitch.js"></script>
+      </footer>
+    </div>
+  </body>
+</html>
